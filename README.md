@@ -10,6 +10,8 @@ I work as a Software Development Engineer in B2B manufacturing software. I build
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/mansi090)
 [![CodeChef](https://img.shields.io/badge/CodeChef-5B4638?style=flat-square&logo=codechef&logoColor=white)](https://www.codechef.com/users/mansid875)
 
+**[See all my projects in one place →](https://portfolio12-eight-azure.vercel.app)**
+
 ## Featured projects
 
 ### 🤖 AI and LLM tools
@@ -32,7 +34,7 @@ I work as a Software Development Engineer in B2B manufacturing software. I build
 
 | Project | What it does | Built with |
 |---|---|---|
-| **[Custom STL](https://github.com/Mansi090/My_own_stl)** | `vector`, `map`, `set` and `stack` rebuilt from scratch on a Red-Black Tree | C++ |
+| **[Custom STL](https://github.com/Mansi090/My_own_stl)** | `vector`, `map`, `set` and `stack` rebuilt from scratch, with a Red-Black Tree behind `map` and `set` | C++ |
 | **[Real-Time Chat](https://github.com/Mansi090/Real-Time-Chat-Application-Assignment)** | Live messaging with online status and typing indicators | React, Socket.IO, Express |
 
 ## Tools I use
