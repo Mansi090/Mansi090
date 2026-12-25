@@ -1,69 +1,43 @@
-<h1 align="center">Hi <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"/>, I'm Mansi Dixit</h1>
-<h3 align="center">A passionate  developer from India</h3>
+# Hi, I'm Mansi 👋
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=mansi090&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" /> 
-</p>
+**Software engineer building tools that let AI do real work.**
 
-<hr style="border:1px solid #0e75b6;">
+I work as a Software Development Engineer in B2B manufacturing software. I build MCP servers that let an LLM create, edit and check production forms, along with the React screens around them. Before that I trained computer vision models in PyTorch and shipped full-stack web apps.
 
-### 👩‍💻 About Me
-- 🔹 Frontend Developer from India
-- 🔹 Passionate about web development, coding challenges,machine learning and open-source
-- 🔹 Working with **C++**, **Python**, and **JavaScript**
-- 🔹 Currently exploring backend development and databases 🗄️
+📍 Kolkata, India · 🎓 B.Tech Computer Science, 2026
 
-<hr style="border:1px solid #0e75b6;">
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/mansi-dixit-ab5078242)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/mansi090)
+[![CodeChef](https://img.shields.io/badge/CodeChef-5B4638?style=flat-square&logo=codechef&logoColor=white)](https://www.codechef.com/users/mansid875)
 
-### 🔗 Connect with Me
-<p align="left">
-  <a href="https://twitter.com/mansidixit93629" target="blank">
-    <img align="center" src="https://img.shields.io/badge/Twitter-%231DA1F2.svg?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter" />
-  </a>
-  <a href="https://linkedin.com/in/mansi-dixit" target="blank">
-    <img align="center" src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://instagram.com/mansi_dixit.090" target="blank">
-    <img align="center" src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-  <a href="https://www.codechef.com/users/mansid875" target="blank">
-    <img align="center" src="https://img.shields.io/badge/CodeChef-%2357a2db.svg?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef" />
-  </a>
-  <a href="https://www.leetcode.com/mansi090" target="blank">
-    <img align="center" src="https://img.shields.io/badge/LeetCode-%23FFA116.svg?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" />
-  </a>
-</p>
+## Featured projects
 
-<hr style="border:1px solid #0e75b6;">
+### 🤖 AI and LLM tools
 
-### 💼 Languages and Tools
-<p align="left"> 
-  <img src="https://img.shields.io/badge/C++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/Python-%233776AB.svg?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/MySQL-%234479A1.svg?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/MongoDB-%2347A248.svg?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
-</p>
+| Project | What it does | Built with |
+|---|---|---|
+| **[spotify-mcp](https://github.com/Mansi090/spotify-mcp)** | An MCP server with 26 tools that lets Claude control Spotify, build playlists of songs you haven't heard, and plan music around your calendar | TypeScript, MCP SDK, OAuth PKCE, Zod |
+| **[AI Component Generator](https://github.com/Mansi090/Component-Multi-Component-Generator-Platform)** | Describe a UI component in chat, see it live in a sandboxed preview, then edit the code | Next.js, Express, MongoDB, OpenRouter |
+| **[Study Tool](https://github.com/Mansi090/study-tool)** | Turns PDF, DOCX and text files into summaries, flashcards and quizzes | React, TypeScript, Express, OpenAI |
 
-<hr style="border:1px solid #0e75b6;">
+### 🧠 Machine learning
 
-### 🌟 Featured Projects
-- [Sorting Visualizer](https://github.com/mansi090/sorting-visualizer) - Interactive visualizer for sorting algorithms.
-- [Portfolio Website](https://portfolio12-eight-azure.vercel.app/) - Personal website showcasing projects and skills.
+| Project | What it does | Built with |
+|---|---|---|
+| **[Lung Segmentation](https://github.com/Mansi090/Early-Screening-of-Lung-Disease)** | A residual U-Net written from scratch that outlines lungs in chest X-rays | PyTorch, Albumentations |
+| **[TrOCR Handwriter](https://github.com/Mansi090/TrOCR-Handwriter)** | Fine-tunes a transformer to read handwritten sentences | PyTorch, Hugging Face, OpenCV |
+| **[Insurance Premium API](https://github.com/Mansi090/insurance-premium-prediction-fastapi)** | Serves a trained model with validated inputs and class probabilities | FastAPI, Pydantic, Docker |
 
-<hr style="border:1px solid #0e75b6;">
+### 🛠️ Fundamentals
 
-### 📊 GitHub Stats
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=mansi090&show_icons=true&locale=en&layout=compact&theme=radical" alt="Top Languages" />
-</p>
+| Project | What it does | Built with |
+|---|---|---|
+| **[Custom STL](https://github.com/Mansi090/My_own_stl)** | `vector`, `map`, `set` and `stack` rebuilt from scratch on a Red-Black Tree | C++ |
+| **[Real-Time Chat](https://github.com/Mansi090/Real-Time-Chat-Application-Assignment)** | Live messaging with online status and typing indicators | React, Socket.IO, Express |
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mansi090&show_icons=true&locale=en&theme=radical" alt="GitHub Stats" />
-</p>
+## Tools I use
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mansi090&theme=radical" alt="GitHub Streak" />
-</p>
+**Languages:** Python, TypeScript, JavaScript, SQL, C++<br>
+**AI:** Model Context Protocol, LLM APIs, PyTorch, Hugging Face<br>
+**Web:** React, Next.js, Tailwind CSS, Node.js, FastAPI, Django REST<br>
+**Infra:** Docker, AWS, GitHub Actions, Vercel
